@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46b6e8a99b7b3a842b5b95217ea8cc48, type: 3}
+  m_Name: ItemBlockListData
+  m_EditorClassIdentifier: 
+  itemBlockListData:
+  - itemBlockType: 1
+    sprite: {fileID: 21300000, guid: 7bcbaeadd53c836409b10fab824a0ea8, type: 3}
+  - itemBlockType: 3
+    sprite: {fileID: 21300000, guid: 099d5c49d35c390469d89dda38109c17, type: 3}
+  - itemBlockType: 4
+    sprite: {fileID: 21300000, guid: c3a9ee953e8008b4393c8434219a6116, type: 3}
+  - itemBlockType: 5
+    sprite: {fileID: 21300000, guid: 48587c41cc1625046a6dccc693b07adb, type: 3}
+  - itemBlockType: 6
+    sprite: {fileID: 21300000, guid: 08c636cf676d48d47ad28277fc0dbaf4, type: 3}
+  - itemBlockType: 7
+    sprite: {fileID: 21300000, guid: a3e4152df485d094585490c91cd2a1fe, type: 3}
+  - itemBlockType: 2
+    sprite: {fileID: 21300000, guid: 42681102a34e306429f8d554a28e4788, type: 3}
